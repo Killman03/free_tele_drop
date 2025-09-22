@@ -1,0 +1,9 @@
+# env_example.txt
+# Пример файла с переменными окружения
+# Скопируйте этот файл в .env и заполните своими данными
+
+# Получите эти данные на https://my.telegram.org/apps
+TELEGRAM_API_ID=5717967396
+TELEGRAM_API_HASH=your_api_hash_here
+TELEGRAM_PHONE=+1234567890
+
